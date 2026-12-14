@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img">
+  <title>Terminal de Nicolás: whoami, stack y enfoque</title>
+  <desc>whoami: Nicolás David Cortés Oviedo. Stack: n8n, PHP, JavaScript, Python, PostgreSQL, Docker, OpenAI y WhatsApp. Enfoque: agentes de IA para WhatsApp y voz, CRM omnicanal y automatizaciones en n8n.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <clipPath id="frame" clipPathUnits="userSpaceOnUse">
+      <rect width="960" height="380" rx="20"/>
+    </clipPath>
+    <clipPath id="ln0" clipPathUnits="userSpaceOnUse">
+      <rect x="32.0" y="60.0" width="900.0" height="26.0">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear"
+          values="0;0;900.0;900.0;0" keyTimes="0;0.02;0.10;0.92;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="ln1" clipPathUnits="userSpaceOnUse">
+      <rect x="32.0" y="88.0" width="900.0" height="26.0">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear"
+          values="0;0;900.0;900.0;0" keyTimes="0;0.10;0.22;0.92;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="ln2" clipPathUnits="userSpaceOnUse">
+      <rect x="32.0" y="142.0" width="900.0" height="26.0">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear"
+          values="0;0;900.0;900.0;0" keyTimes="0;0.24;0.32;0.92;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="ln3" clipPathUnits="userSpaceOnUse">
+      <rect x="32.0" y="170.0" width="900.0" height="26.0">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear"
+          values="0;0;900.0;900.0;0" keyTimes="0;0.32;0.42;0.92;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="ln4" clipPathUnits="userSpaceOnUse">
+      <rect x="32.0" y="198.0" width="900.0" height="26.0">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear"
+          values="0;0;900.0;900.0;0" keyTimes="0;0.40;0.50;0.92;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="ln5" clipPathUnits="userSpaceOnUse">
+      <rect x="32.0" y="252.0" width="900.0" height="26.0">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear"
+          values="0;0;900.0;900.0;0" keyTimes="0;0.50;0.58;0.92;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="ln6" clipPathUnits="userSpaceOnUse">
+      <rect x="32.0" y="280.0" width="900.0" height="26.0">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear"
+          values="0;0;900.0;900.0;0" keyTimes="0;0.58;0.68;0.92;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="ln7" clipPathUnits="userSpaceOnUse">
+      <rect x="32.0" y="308.0" width="900.0" height="26.0">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear"
+          values="0;0;900.0;900.0;0" keyTimes="0;0.66;0.76;0.92;1"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="380" fill="#ffffff"/>
+    <rect width="960" height="46" fill="#f1f5f9"/>
+    <rect x="0" y="0" width="4" height="380" fill="url(#accent)"/>
+    <text x="24" y="29" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#0e7490">cortech</text>
+    <text x="108" y="29" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#334155">· terminal</text>
+    <text x="760" y="29" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748b">~/bogotá</text>
+        <text x="36" y="78" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" clip-path="url(#ln0)"><tspan fill="#6d28d9">$</tspan><tspan fill="#0e7490"> whoami</tspan></text>
+    <text x="36" y="106" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f172a" clip-path="url(#ln1)">Nicolás David Cortés Oviedo</text>
+    <text x="36" y="160" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" clip-path="url(#ln2)"><tspan fill="#6d28d9">$</tspan><tspan fill="#0e7490"> cat stack.txt</tspan></text>
+    <text x="36" y="188" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f172a" clip-path="url(#ln3)">n8n · PHP · JavaScript · Python</text>
+    <text x="36" y="216" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f172a" clip-path="url(#ln4)">PostgreSQL · Docker · OpenAI · WhatsApp</text>
+    <text x="36" y="270" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" clip-path="url(#ln5)"><tspan fill="#6d28d9">$</tspan><tspan fill="#0e7490"> cat enfoque.txt</tspan></text>
+    <text x="36" y="298" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f172a" clip-path="url(#ln6)">Agentes de IA para WhatsApp y voz, CRM omnicanal</text>
+    <text x="36" y="326" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f172a" clip-path="url(#ln7)">y automatizaciones en n8n, en producción.</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.74;0.78;0.92;1" dur="10s" repeatCount="indefinite"/>
+      <rect x="36" y="338" width="10" height="16" rx="1.5" fill="#0e7490">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.45;0.45;1" dur="1.05s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+  <rect width="960" height="380" rx="20" fill="none" stroke="#d7e2ee"/>
+</svg>
