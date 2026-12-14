@@ -1,82 +1,202 @@
-<h1 align="center">Hola, soy Nicolas Cortes Oviedo</h1>
-<h3 align="center">Especialista en Automatización de Procesos con IA · Bogotá, Colombia</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-dark.svg" alt="Nicolás Cortés Oviedo, especialista en automatización de procesos con IA. Bogotá, Colombia. Cortech." width="100%">
+  </picture>
+</p>
 
 <p align="center">
-  <a href="https://cortechcol.com"><img src="https://img.shields.io/badge/Portafolio-cortechcol.com-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://cortechcol.com/CV_Nicolas_Oviedo/"><img src="https://img.shields.io/badge/CV%20web-ES%20%7C%20EN-0A66C2?style=for-the-badge&logo=readthedocs&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/nicolas-cortes-oviedo"><img src="https://img.shields.io/badge/LinkedIn-Nicolas%20Cortes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:nicolasoviedo@cortechcol.com"><img src="https://img.shields.io/badge/Email-nicolasoviedo%40cortechcol.com-D14836?style=for-the-badge&logo=maildotru&logoColor=white"/></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
+    <img src="assets/terminal-dark.svg" alt="Terminal: whoami, Nicolás David Cortés Oviedo. Stack con n8n, PHP, JavaScript, Python, PostgreSQL, Docker, OpenAI y WhatsApp. Enfoque: agentes de IA para WhatsApp y voz, CRM omnicanal y automatizaciones en n8n." width="100%">
+  </picture>
 </p>
 
----
+Hola, soy **Nicolás Cortés Oviedo**. Desde Bogotá construyo, con la marca [Cortech](https://cortechcol.com), agentes de IA para WhatsApp y voz, flujos en **n8n** y CRMs omnicanal, y los dejo funcionando en producción.
 
-### Portafolio y CV
-- **Portafolio:** [cortechcol.com](https://cortechcol.com), con mis proyectos y una demo en vivo de cada uno, con datos ficticios.
-- **CV web bilingüe (ES/EN):** [cortechcol.com/CV_Nicolas_Oviedo](https://cortechcol.com/CV_Nicolas_Oviedo/), con versión en PDF para descargar.
-- **Estado de mis plataformas:** [cortechcol.com/monitor](https://cortechcol.com/monitor/)
+Trabajo de punta a punta: entiendo el proceso, construyo el agente o el CRM y lo dejo estable para el equipo que lo usa.
 
-### Mi servidor
-Todo mi portafolio y mis proyectos corren en **mi propio servidor Linux**, que administro de punta a punta:
+## Herramientas
 
-- **Docker + Easypanel** para desplegar n8n, Ollama, Open WebUI y bases de datos
-- **Cloudflare Tunnel** con dominio propio y HTTPS, sin exponer puertos
-- **Cloudflare Zero Trust (Access)** para proteger los paneles de administración
-- **Traefik + Nginx** como proxy y enrutamiento por subdominios
-- **IA local con Ollama** junto a modelos en la nube
-- **Monitoreo** de disponibilidad y errores, **backups** y demos aisladas con datos que se reinician solos
-- **Correo con dominio propio** y seguridad con login central, límite de peticiones y credenciales cifradas
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg">
+    <img src="assets/skills-dark.svg" alt="Stack: n8n, OpenAI, WhatsApp, PHP, JavaScript, Python, MySQL, PostgreSQL, Docker, Nginx, Linux, Git, Retell AI, Meta, APIs REST y Webhooks." width="100%">
+  </picture>
+</p>
 
-### Qué hago
-Diseño, construyo y opero **automatizaciones con IA** para procesos operativos, comerciales y de atención al cliente, bajo mi marca **Cortech**:
+Con esto armo los proyectos y el servidor donde corren: Linux, Docker y Nginx, con las APIs de WhatsApp y de Meta.
 
-- Flujos en **n8n** integrados con **APIs REST, webhooks y OAuth**
-- **Agentes de IA conversacionales** para WhatsApp, Facebook e Instagram
-- **Agentes de voz** con **Retell AI**
-- **CRM y contact center omnicanal** (creador de CRM Arya y OCP Arya)
+## Proyectos
 
-### Proyectos destacados
-Todos tienen **demo en vivo** con datos ficticios en [cortechcol.com](https://cortechcol.com).
+Nueve proyectos con demo en vivo. Los datos que ves son de ejemplo.
 
-| Proyecto | Qué es |
-|---|---|
-| **CardioIA** *(en producción, Cardionet)* | Agente de IA, CRM, OCP, agentes para Facebook, Instagram y WhatsApp y agente de voz con Retell AI |
-| **CRM Arya / OCP Arya** | CRM omnicanal y plataforma de supervisión de contact center |
-| **Bogo AI** | CRM de ventas y pedidos con embudo, cotizaciones, omnicanalidad y agente IA |
-| **Avora IA** | CRM inmobiliario con leads y atención automatizada |
-| **PRESTO** *(Frayco)* | WhatsApp, CRM y OCP |
-| **Monitor de estado** | Disponibilidad y alertas en tiempo real de mis plataformas y n8n ([ver](https://cortechcol.com/monitor/)) |
-| [**ARYA**](https://github.com/Nicoviedo68/ARYA) | CRM omnicanal: inbox de WhatsApp, Facebook e Instagram, tareas n8n e integraciones Meta y OpenAI |
-| [**Personal**](https://github.com/Nicoviedo68/Personal) | Mi CV web bilingüe (ES/EN), publicado en [cortechcol.com/CV_Nicolas_Oviedo](https://cortechcol.com/CV_Nicolas_Oviedo/) |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://cortechcol.com/nexus/"><img src="assets/demos/nexus.gif" alt="Demo de Nexus, asistente de IA que atiende por texto, voz, foto y PDF" width="100%"></a>
+      <br>
+      <strong>Nexus</strong><br>
+      <em>Agente de IA</em><br>
+      Atiende al cliente por texto, voz, foto y PDF, guarda el lead y agenda la cita.
+      <br><br>
+      <img src="assets/badges/n8n.svg" alt="n8n" height="22">
+      <img src="assets/badges/openai.svg" alt="OpenAI" height="22">
+      <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="22">
+      <br><br>
+      <a href="https://cortechcol.com/nexus/"><img src="assets/badges/demo.svg" alt="Demo en vivo" height="32"></a>
+      &nbsp;
+      <a href="https://github.com/Nicoviedo68/nexus"><img src="assets/badges/repo.svg" alt="Repositorio" height="32"></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://cortechcol.com/Arya/demo.php"><img src="assets/demos/arya.gif" alt="Demo de Arya, CRM omnicanal y panel de supervisión" width="100%"></a>
+      <br>
+      <strong>Arya</strong><br>
+      <em>Centro de contacto</em><br>
+      CRM omnicanal y panel de supervisión para equipos de ventas y servicio al cliente.
+      <br><br>
+      <img src="assets/badges/php.svg" alt="PHP" height="22">
+      <img src="assets/badges/javascript.svg" alt="JavaScript" height="22">
+      <img src="assets/badges/mysql.svg" alt="MySQL" height="22">
+      <img src="assets/badges/n8n.svg" alt="n8n" height="22">
+      <br><br>
+      <a href="https://cortechcol.com/Arya/demo.php"><img src="assets/badges/demo.svg" alt="Demo en vivo" height="32"></a>
+      &nbsp;
+      <a href="https://github.com/Nicoviedo68/arya-crm"><img src="assets/badges/repo.svg" alt="Repositorio" height="32"></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://cortechcol.com/Avora/demo.php"><img src="assets/demos/avora-ia.gif" alt="Demo de Avora IA, CRM inmobiliario" width="100%"></a>
+      <br>
+      <strong>Avora IA</strong><br>
+      <em>Inmobiliario</em><br>
+      CRM inmobiliario con IA para inmobiliarias, agentes y constructoras.
+      <br><br>
+      <img src="assets/badges/php.svg" alt="PHP" height="22">
+      <img src="assets/badges/javascript.svg" alt="JavaScript" height="22">
+      <img src="assets/badges/mysql.svg" alt="MySQL" height="22">
+      <img src="assets/badges/n8n.svg" alt="n8n" height="22">
+      <br><br>
+      <a href="https://cortechcol.com/Avora/demo.php"><img src="assets/badges/demo.svg" alt="Demo en vivo" height="32"></a>
+      &nbsp;
+      <a href="https://github.com/Nicoviedo68/avora-ia"><img src="assets/badges/repo.svg" alt="Repositorio" height="32"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://cortechcol.com/bogo_ai/demo.php"><img src="assets/demos/bogo-ai.gif" alt="Demo de Bogo AI, CRM comercial" width="100%"></a>
+      <br>
+      <strong>Bogo AI</strong><br>
+      <em>Comercio</em><br>
+      CRM comercial con IA para negocios: clientes, ventas y seguimiento en un solo lugar.
+      <br><br>
+      <img src="assets/badges/php.svg" alt="PHP" height="22">
+      <img src="assets/badges/javascript.svg" alt="JavaScript" height="22">
+      <img src="assets/badges/mysql.svg" alt="MySQL" height="22">
+      <img src="assets/badges/whatsapp.svg" alt="WhatsApp" height="22">
+      <br><br>
+      <a href="https://cortechcol.com/bogo_ai/demo.php"><img src="assets/badges/demo.svg" alt="Demo en vivo" height="32"></a>
+      &nbsp;
+      <a href="https://github.com/Nicoviedo68/bogo-ai"><img src="assets/badges/repo.svg" alt="Repositorio" height="32"></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://cortechcol.com/CardioIA/demo.php"><img src="assets/demos/cardioia.gif" alt="Demo de CardioIA, plataforma de atención para clínicas" width="100%"></a>
+      <br>
+      <strong>CardioIA</strong><br>
+      <em>Salud</em><br>
+      Plataforma para clínicas: atención omnicanal de pacientes con agentes de IA.
+      <br><br>
+      <img src="assets/badges/php.svg" alt="PHP" height="22">
+      <img src="assets/badges/javascript.svg" alt="JavaScript" height="22">
+      <img src="assets/badges/mysql.svg" alt="MySQL" height="22">
+      <img src="assets/badges/n8n.svg" alt="n8n" height="22">
+      <br><br>
+      <a href="https://cortechcol.com/CardioIA/demo.php"><img src="assets/badges/demo.svg" alt="Demo en vivo" height="32"></a>
+      &nbsp;
+      <a href="https://github.com/Nicoviedo68/cardioia"><img src="assets/badges/repo.svg" alt="Repositorio" height="32"></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://cortechcol.com/bogovia/"><img src="assets/demos/bogovia.gif" alt="Demo de BogoVIA, recorridos en bicicleta y patineta por Bogotá" width="100%"></a>
+      <br>
+      <strong>BogoVIA</strong><br>
+      <em>Movilidad</em><br>
+      Aplicación web para planear recorridos en bicicleta y patineta eléctrica por Bogotá.
+      <br><br>
+      <img src="assets/badges/osm.svg" alt="OpenStreetMap" height="22">
+      <img src="assets/badges/leaflet.svg" alt="Leaflet" height="22">
+      <br><br>
+      <a href="https://cortechcol.com/bogovia/"><img src="assets/badges/demo.svg" alt="Demo en vivo" height="32"></a>
+      &nbsp;
+      <a href="https://github.com/Nicoviedo68/bogovia"><img src="assets/badges/repo.svg" alt="Repositorio" height="32"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://cortechcol.com/vacancol-demo/"><img src="assets/demos/vacancol.gif" alt="Demo de Vacancol, buscador de vacantes con IA y postulación asistida" width="100%"></a>
+      <br>
+      <strong>Vacancol</strong><br>
+      <em>Empleo</em><br>
+      Analiza tu hoja de vida con IA, te trae las vacantes que encajan y te deja postularte cuando lo apruebas.
+      <br><br>
+      <img src="assets/badges/n8n.svg" alt="n8n" height="22">
+      <img src="assets/badges/ia.svg" alt="IA" height="22">
+      <br><br>
+      <a href="https://cortechcol.com/vacancol-demo/"><img src="assets/badges/demo.svg" alt="Demo en vivo" height="32"></a>
+      &nbsp;
+      <a href="https://github.com/Nicoviedo68/vacancol"><img src="assets/badges/repo.svg" alt="Repositorio" height="32"></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://cortechcol.com/soporte/"><img src="assets/demos/agente-rag.gif" alt="Demo del agente RAG de soporte, que responde con la documentación y cita la fuente" width="100%"></a>
+      <br>
+      <strong>Agente RAG</strong><br>
+      <em>Soporte</em><br>
+      Responde con la documentación del portafolio, cita la fuente y escala a una persona si no basta.
+      <br><br>
+      <img src="assets/badges/n8n.svg" alt="n8n" height="22">
+      <br><br>
+      <a href="https://cortechcol.com/soporte/"><img src="assets/badges/demo.svg" alt="Demo en vivo" height="32"></a>
+      &nbsp;
+      <a href="https://github.com/Nicoviedo68/agente-rag"><img src="assets/badges/repo.svg" alt="Repositorio" height="32"></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://cortechcol.com/monitor/"><img src="assets/demos/monitor.gif" alt="Demo del monitor de servicios hecho con n8n" width="100%"></a>
+      <br>
+      <strong>Monitor de servicios</strong><br>
+      <em>Operación</em><br>
+      Diagnostica fallos de las plataformas en tiempo real y avisa antes de que afecten la operación.
+      <br><br>
+      <img src="assets/badges/n8n.svg" alt="n8n" height="22">
+      <br><br>
+      <a href="https://cortechcol.com/monitor/"><img src="assets/badges/demo.svg" alt="Demo en vivo" height="32"></a>
+      &nbsp;
+      <a href="https://github.com/Nicoviedo68/monitor-servicios"><img src="assets/badges/repo.svg" alt="Repositorio" height="32"></a>
+    </td>
+  </tr>
+</table>
 
-### Tecnologías
+## Formación
+
+- **Oracle** Agentic AI Foundations Associate
+- **Oracle** Cloud Infrastructure (OCI) AI Foundations Associate
+- **Oracle** Fusion AI Agent Studio Foundations Associate
+- **SENA** Tecnología en Análisis y Desarrollo de Software (en curso)
+
+**Idiomas:** español nativo · inglés intermedio
+
+## Contacto
+
+Si quieres ver una demo o conversar sobre un proceso, escríbeme. Estoy disponible para roles remotos, híbridos o presenciales.
+
 <p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Retell%20AI-111111?style=flat-square"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flowise-4B5563?style=flat-square"/>
-  <img src="https://img.shields.io/badge/WhatsApp%20Business%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Meta%20APIs-0866FF?style=flat-square&logo=meta&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square"/>
+  <a href="https://cortechcol.com"><img src="assets/badges/web.svg" alt="Portafolio en cortechcol.com" height="32"></a>
+  &nbsp;
+  <a href="https://cortechcol.com/CV_Nicolas_Oviedo/"><img src="assets/badges/cv.svg" alt="Hoja de vida de Nicolás Cortés Oviedo" height="32"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/nicolas-cortes-oviedo"><img src="assets/badges/linkedin.svg" alt="LinkedIn de Nicolás Cortés Oviedo" height="32"></a>
+  &nbsp;
+  <a href="mailto:nicolasoviedo@cortechcol.com"><img src="assets/badges/email.svg" alt="Correo a nicolasoviedo@cortechcol.com" height="32"></a>
 </p>
 
-### Certificaciones
-- Oracle Agentic AI Foundations Associate
-- Oracle Cloud Infrastructure (OCI) AI Foundations Associate
-- Oracle Fusion AI Agent Studio Foundations Associate
-
-Formación técnica: SENA
-
-### Idiomas
-Español nativo · Inglés intermedio
-
----
-<p align="center"><i>Abierto a oportunidades remotas y proyectos de automatización con IA · <a href="https://cortechcol.com">cortechcol.com</a></i></p>
+Hecho en Bogotá · [cortechcol.com](https://cortechcol.com)
